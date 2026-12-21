@@ -80,7 +80,7 @@
 
 Ustanovenie § 4 je kompetenčným jadrom zákona. Napĺňa § 1 písm. c) tým, že nároky vyplývajúce zo zákona č. 87/1991 Zb. o mimosúdnych rehabilitáciách (označovaného ako „osobitný predpis“) a nároky podľa § 2 a § 3 tohto zákona rozdeľuje medzi jednotlivé ústredné orgány štátnej správy Slovenskej republiky. Rozhodujúcim kritériom je vecná povaha nároku.
 
-**Odsek 1 – Ministerstvo financií Slovenskej republiky** je príslušné na majetkové vyrovnanie so štátom: prijatie kúpnej ceny alebo náhrady, ktorú štát vyplatil pri odňatí veci [písm. a)], vrátenie kúpnej ceny [písm. b) a g)], vyplatenie finančných náhrad v prípadoch podľa § 6, § 16 ods. 2 a § 20 ods. 1 a 2 zákona č. 87/1991 Zb. [písm. c) až e)] a prijatie sumy za pohľadávky peňažných ústavov vyporiadané štátom podľa § 10 ods. 2 tohto zákona [písm. f)]. Na odsek 1 nadväzuje procesná úprava v § 5 a zastupovanie v súdnom spore podľa § 6 ods. 4.
+**Odsek 1 – Ministerstvo financií Slovenskej republiky** je príslušné na majetkové vyrovnanie so štátom: prijatie kúpnej ceny alebo náhrady, ktorú štát vyplatil pri odňatí veci [písm. a)], vrátenie kúpnej ceny [písm. b) a g)], vyplatenie finančných náhrad v prípadoch podľa § 6, § 16 ods. 2 a § 20 ods. 1 a 2 zákona č. 87/1991 Zb. [písm. c) až e)] a prijatie sumy za pohľadávky peňažných ústavov vyporiadané štátom podľa § 10 ods. 2 zákona č. 87/1991 Zb. [písm. f)]. Na odsek 1 nadväzuje procesná úprava v § 5 a zastupovanie v súdnom spore podľa § 6 ods. 4.
 
 **Odsek 2 – Ministerstvo školstva, mládeže a športu Slovenskej republiky** vydáva pokyn pre študijnú rehabilitáciu podľa § 18 ods. 2 zákona č. 87/1991 Zb.; ide aj o rehabilitáciu podľa § 3 ods. 2 písm. e).
 
