@@ -222,6 +222,12 @@ V spore štát zastupuje okresný úrad podľa § 6 ods. 4. Za neuspokojenie ná
 
 Príklad: Ak ministerstvo doručí zamietavé stanovisko 15. mája, žalobu je potrebné podať najneskôr do 15. mája nasledujúceho roka.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [9Cdo/91/2022](https://obcan.justice.sk/content/public/item/77125a3e-f4ed-4244-8edf-eae9afc17d2a) — 29. 7. 2024, rozsudok · [karta rozhodnutia](judikatura/NS-SR-9Cdo-91-2022.md)
+  > „Vyššie uvedené ustanovenie reštitučného zákona zveruje súdu riešiť vzťahy, ktoré vznikajú pri uplatnení nároku na peňažnú náhradu medzi oprávnenou osobou a ústredným orgánom štátnej správy, ktorým je podľa § 4 ods. 4 písm. d) ZoZMK Ministerstvo spravodlivosti Slovenskej republiky.“
+  *Poznámka:* Rozhodnutie cituje ustanovenie ako § 8 ods. 3 v znení zákona č. 492/1992 Zb.; v aktuálnom znení ide o § 8 ods. 2 s rovnakým textom.
+
 ### § 8a — Prechodné ustanovenia k úpravám účinným od 1. januára 2016
 
 **Znenie predpisu:**
